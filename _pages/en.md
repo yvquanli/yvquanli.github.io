@@ -217,7 +217,7 @@ Close Partner: [Xiaorui Wang](https://scholar.google.com/citations?hl=zh-CN&user
   <tr><td class="cv-date">2026.9</td><td>Invited expert participant in a digital-finance discussion meeting of the Financial Affairs Office of the CPC Guizhou Provincial Committee</td></tr>
   <tr><td class="cv-date">2026.9</td><td>The 15th "Challenge Cup" Guizhou Provincial College Student Entrepreneurship Plan Competition, First Supervising Teacher, Provincial Third Prize</td></tr>
   <tr><td class="cv-date">2026.8</td><td>The 7th "Huashu Cup" Mathematical Contest in Modeling (Graduate Group), Supervising Teacher, National First Prize</td></tr>
-  <tr><td class="cv-date">2026.8 - Present</td><td>Plant Protection, Inaugural Youth Editorial Board</td></tr>
+  <tr><td class="cv-date">2026.9 - Present</td><td>Plant Protection, Inaugural Youth Editorial Board</td></tr>
   <tr><td class="cv-date">2026.8</td><td><a href="https://mp.weixin.qq.com/s/D6AHRKW6DE1VkDKPoRsqCA">AI for Science Congress 2026 (Beijing)</a>, Poster selected for on-site presentation</td></tr>
   <tr><td class="cv-date">2026.8</td><td>Invited expert consultant for AI-related meetings of the Guizhou Provincial Department of Science and Technology (×3)</td></tr>
   <tr><td class="cv-date">2026.7</td><td>Invited expert participant in big-data discussion meetings of the Guizhou Provincial Big Data Bureau</td></tr>
