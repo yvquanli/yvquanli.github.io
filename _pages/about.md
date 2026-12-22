@@ -145,10 +145,10 @@ author_profile: true
 #### 修改中
 
 - **[2026 小修]** Vinit Kumar, Melina Sarabandi, **<font color="#ff9933">Yuquan Li*</font>**, Qi Wang\*, Gefei Hao\*. Engineering proactive plant healthcare with generative biological artificial intelligence[J]. `Exploration`, 小修中.
-- **[2026 小修]** Xinyu Dong, Xiaorui Wang, Yawen Dong, Barana C. Jayawardana, Xiaojun Yao, **<font color="#ff9933">Yuquan Li*</font>**, Gefei Hao\*. DEF-DTI: Decision-level evidence factorization for drug-target interaction prediction across data regimes[J]. `Advanced Science`, 小修中.
 
 #### 2026年度
 
+- **[2026j]** Xinyu Dong, Xiaorui Wang, Yawen Dong, Barana C. Jayawardana, Xiaojun Yao, **<font color="#ff9933">Yuquan Li*</font>**, Gefei Hao\*. DEF-DTI: Decision-level evidence factorization for drug-target interaction prediction across data regimes[J]. `Advanced Science`, 2026, 已接收.
 - **[2026i]** Nanjie Jiang, Shuyao Zhang, **<font color="#ff9933">Yuquan Li*</font>**, Lan Jin\*. GlycoSenseFormer: A hierarchical SE(3)-equivariant model for carbohydrate NMR chemical shift prediction[J]. `Journal of Chemical Information and Modeling`, 2026. [[HTML]](https://doi.org/10.1021/acs.jcim.6c02646)
 - **[2026h]** Shiwei Ao†, Jingjing Huang†, Changhao Yang†, Yuqiang Zhang, Yiting Lei\*, **<font color="#ff9933">Yuquan Li*</font>**, Donghui Zhang\*, Liangbin Zhou\*. The PIONEER program: A new regulatory blueprint for NAMs-driven drug innovation in China[J]. `The Innovation Drug Discovery`, 2026: 100052. [[HTML]](https://www.the-innovation.org/article/doi/10.59717/j.xinn-drugdisc.2026.100052)  [[PDF]](https://www.the-innovation.org/data/article/export-pdf?id=6b04cca3d1f19f119d5280d2)
 - **[2026g]** Minggan Xiao, Panfeng Chen\*, Hang Gu, Hao Yang, Shiming Chen, **<font color="#ff9933">Yuquan Li</font>**, Yong-Jin Liu, Jiebo Luo, Qi Wang\*. ResLoRA: Residual low-rank adaptation with gradient decoupling for efficient large language model fine-tuning[J]. `IEEE Transactions on Pattern Analysis and Machine Intelligence`, 2026, 已接收. [[DOI]](https://doi.org/10.1109/TPAMI.2026.3757301)
